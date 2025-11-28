@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picverse</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1><a href="index.html">Picverse</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="submission.html">Submission</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="aboutUs.html">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="./foto/foto1.jpg" style="width: 100%" alt="Vibrant Digital Art by Alex Lee">                    
+                    <span class="slide-artist-name">Artist1</span>
+                </div>
+
+                <div class="slide fade">
+                    <img src="./foto/How I Saved Myself by Surrendering When Everything Fell Apart - Tiny Buddha.jpg" style="width:100%" alt="Abstract Colors by Jamie Kim">
+                    <span class="slide-artist-name">Artist2</span>
+                </div>
+
+                <div class="slide fade">
+                    <img src="./foto/foto3.jpg" style="width:100%" alt="Futuristic Landscape by Chris Wong">
+                    <span class="slide-artist-name">Artist3</span>
+                </div>
+
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+            <div style="text-align:center">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+            <div class="container hero-content">
+                <h2>Your Canvas, Your Community.</h2> <p>Explore inspiring artworks by <span id="currentArtistName"></span>.</p> <a href="gallery.html" class="button">View Gallery</a>
+            </div>
+        </section>
+
+        <section class="trending-tags-section">
+            <div class="container">
+                <h2>Top Trending Tags</h2>
+                <div class="tags-grid">
+                    <a href="#" class="tag-item">#AbstractArt</a>
+                    <a href="#" class="tag-item">#DigitalPainting</a>
+                    <a href="#" class="tag-item">#CharacterDesign</a>
+                    <a href="#" class="tag-item">#ConceptArt</a>
+                    <a href="#" class="tag-item">#FantasyArt</a>
+                    <a href="#" class="tag-item">#SciFiVisions</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="submission-gallery" id="featured-artworks">
+            <div class="container">
+                <h2>Featured Artworks</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="./foto/c0eaa534-d8fd-424f-991d-99ddd746f4fa.jpg" alt="Sunflowers">
+                        <div class="gallery-item-info">
+                            <h3>Sunflowers</h3>
+                            <p>Artist: Lory</p>
+                            <p class="likes">❤️ 1,234 Likes</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./foto/8386dd30-4910-4d85-9979-72593dd8240a.jpg" alt="Single Rose">
+                        <div class="gallery-item-info">
+                            <h3>Single Rose</h3>
+                            <p>Artist: Jamie</p>
+                            <p class="likes">❤️ 987 Likes</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./foto/343b326d-bb11-4e32-860a-f8537389e6ba.jpg" alt="Pan">
+                        <div class="gallery-item-info">
+                            <h3>Pan</h3>
+                            <p>Artist: Yura</p>
+                            <p class="likes">❤️ 1,502 Likes</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./foto/Abstract - Payhip.jpg" alt="Block">
+                        <div class="gallery-item-info">
+                            <h3>Block</h3>
+                            <p>Artist: Dana</p>
+                            <p class="likes">❤️ 765 Likes</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./foto/d97c6cea-9a43-41f5-926a-7ee9cbdc227e.jpg" alt="Yellow Blue Cloud">
+                        <div class="gallery-item-info">
+                            <h3>Yellow Blue Cloud</h3>
+                            <p>Artist: Jackie</p>
+                            <p class="likes">❤️ 1,120 Likes</p>
+                        </div>
+                    </div>
+                     <div class="gallery-item">
+                        <img src="./foto/5c4dbcad-3583-4339-980d-b0c3d4fdb1e6.jpg" alt="Tree">
+                        <div class="gallery-item-info">
+                            <h3>Tree</h3>
+                            <p>Artist: Forsaken</p>
+                            <p class="likes">❤️ 890 Likes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Picverse Community. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="slidehshow.js"></script>
+</body>
+</html>
